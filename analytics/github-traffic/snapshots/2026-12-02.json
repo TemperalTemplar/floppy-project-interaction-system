@@ -1,0 +1,162 @@
+{
+  "clones": {
+    "clones": [
+      {
+        "count": 3,
+        "timestamp": "2026-11-17T00:00:00Z",
+        "uniques": 3
+      },
+      {
+        "count": 24,
+        "timestamp": "2026-11-18T00:00:00Z",
+        "uniques": 13
+      },
+      {
+        "count": 4,
+        "timestamp": "2026-11-19T00:00:00Z",
+        "uniques": 4
+      },
+      {
+        "count": 17,
+        "timestamp": "2026-11-20T00:00:00Z",
+        "uniques": 11
+      },
+      {
+        "count": 3,
+        "timestamp": "2026-11-21T00:00:00Z",
+        "uniques": 3
+      },
+      {
+        "count": 6,
+        "timestamp": "2026-11-22T00:00:00Z",
+        "uniques": 4
+      },
+      {
+        "count": 8,
+        "timestamp": "2026-11-23T00:00:00Z",
+        "uniques": 5
+      },
+      {
+        "count": 4,
+        "timestamp": "2026-11-24T00:00:00Z",
+        "uniques": 3
+      },
+      {
+        "count": 30,
+        "timestamp": "2026-11-25T00:00:00Z",
+        "uniques": 19
+      },
+      {
+        "count": 5,
+        "timestamp": "2026-11-26T00:00:00Z",
+        "uniques": 5
+      },
+      {
+        "count": 4,
+        "timestamp": "2026-11-27T00:00:00Z",
+        "uniques": 2
+      },
+      {
+        "count": 4,
+        "timestamp": "2026-11-28T00:00:00Z",
+        "uniques": 4
+      },
+      {
+        "count": 3,
+        "timestamp": "2026-11-29T00:00:00Z",
+        "uniques": 3
+      },
+      {
+        "count": 14,
+        "timestamp": "2026-11-30T00:00:00Z",
+        "uniques": 10
+      }
+    ],
+    "count": 129,
+    "uniques": 62
+  },
+  "collected_at_utc": "2026-12-02T04:42:18.667995Z",
+  "collection_date": "2026-12-02",
+  "popular_content": [],
+  "referrers": [],
+  "repository": "TemperalTemplar/floppy-project-interaction-system",
+  "schema_version": "1.0",
+  "source": "GitHub REST traffic API",
+  "views": {
+    "count": 0,
+    "uniques": 0,
+    "views": [
+      {
+        "count": 0,
+        "timestamp": "2026-11-17T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-18T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-19T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-20T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-21T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-22T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-23T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-24T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-25T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-26T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-27T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-28T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-29T00:00:00Z",
+        "uniques": 0
+      },
+      {
+        "count": 0,
+        "timestamp": "2026-11-30T00:00:00Z",
+        "uniques": 0
+      }
+    ]
+  },
+  "window_note": "GitHub traffic endpoints expose a rolling recent window; this snapshot preserves what the API returned at collection time."
+}
